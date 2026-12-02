@@ -57,7 +57,7 @@ Steps below are shown for one chromosome (Chr2).
 p-smoother --input ukb_hap_chr2.vcf.gz --output chr2.smooth.vcf.gz
 ```
 
-**Per-site genetic map** — [DeCODE sex-averaged recombination map, supplementary data S3 from Halldorsson et al. 2019, *Science*](https://www.science.org/doi/10.1126/science.aau1043) (file `aau1043_datas3.gz`, columns `Chr Begin End cMperMb cM`, GRCh38). Lift it over to hg19 first if your VCFs are hg19 (UCSC `liftOver`), then interpolate to each VCF site:
+**Per-site genetic map** — DeCODE sex-averaged recombination map, supplementary data S3 from Halldorsson et al. 2019, *Science*. Lift it over to hg19 first if your VCFs are hg19 (UCSC `liftOver`), then interpolate to each VCF site:
 
 ```bash
 python3 match_maps.py chr2.smooth.vcf.gz aau1043_datas3_hg19.gz chr2 > chr2.map
