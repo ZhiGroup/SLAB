@@ -84,7 +84,7 @@ python3 match_maps.py chr2.smooth.vcf.gz aau1043_datas3_hg19.gz chr2 > chr2.map
 
 ```bash
 java -jar hap-ibd.jar gt=chr2.smooth.vcf.gz map=chr2.map \
-                      out=chr2_hapibd min-seed=2.0 min-output=2.0
+                      out=chr2_hapibd
 ```
 
 **iHS (selscan v3.0.1) and normalization**
